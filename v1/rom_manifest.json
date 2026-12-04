@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "discId": "SLUS-01419",
+  "title": "Tony Hawk's Pro Skater 3 (PS1 NTSC-U)",
+  "fileName": "SLUS-01419.chd",
+  "format": "chd",
+  "emulatorCore": "pcsx_rearmed",
+  "totalBytes": 380197250,
+  "sha256": "115a46e004df3fb402e6b845a633dc8d03db71fde6c56d86cab15fa08981326c",
+  "chunkSize": 36700160,
+  "chunkCount": 11,
+  "generatedAt": "2026-12-04T22:05:33.009Z",
+  "chunks": [
+    {
+      "index": 0,
+      "fileName": "slus-01419.part000",
+      "sizeBytes": 36700160,
+      "sha256": "b8e69ef64a684a5dea587a5150b5daddef023d45e19ea256459aef64d6d46925"
+    },
+    {
+      "index": 1,
+      "fileName": "slus-01419.part001",
+      "sizeBytes": 36700160,
+      "sha256": "a6000c83f92fb3ae58f14e8ab19a8bb99ec7efce5006e24639dc0cd7c3078493"
+    },
+    {
+      "index": 2,
+      "fileName": "slus-01419.part002",
+      "sizeBytes": 36700160,
+      "sha256": "13f5b02bbc5aa1e341210f6bd8b9f360edebdcfd8746bb876b9b03457142c53a"
+    },
+    {
+      "index": 3,
+      "fileName": "slus-01419.part003",
+      "sizeBytes": 36700160,
+      "sha256": "601c266ed754c8dbf233c21e370722d66356b2c4b87d01dc21e9e5e09ce96267"
+    },
+    {
+      "index": 4,
+      "fileName": "slus-01419.part004",
+      "sizeBytes": 36700160,
+      "sha256": "aac1548be193a26b663ccfb82dc4b3996bf844fc515e1539e6c8b31395694214"
+    },
+    {
+      "index": 5,
+      "fileName": "slus-01419.part005",
+      "sizeBytes": 36700160,
+      "sha256": "be7b1081c80b39e9f3e481532e1407003d875b8cf12de7b4efbaab9f16d43c1a"
+    },
+    {
+      "index": 6,
+      "fileName": "slus-01419.part006",
+      "sizeBytes": 36700160,
+      "sha256": "e0d69a36d5756b3b8f208e869da30d0caa04fdc6e93569423a0df4de6fadf081"
+    },
+    {
+      "index": 7,
+      "fileName": "slus-01419.part007",
+      "sizeBytes": 36700160,
+      "sha256": "df88b56ec7856244ee937fd9c86d786591935c959e3502471a16a6d22f29f645"
+    },
+    {
+      "index": 8,
+      "fileName": "slus-01419.part008",
+      "sizeBytes": 36700160,
+      "sha256": "838f12d68585bcfda433427e11f51b0b943faee9e800e911d58ef306b2ac52a7"
+    },
+    {
+      "index": 9,
+      "fileName": "slus-01419.part009",
+      "sizeBytes": 36700160,
+      "sha256": "2d366a1c3e9c97f316ed5bdd6a15e4ff4354acda27adc009986b92da2053569e"
+    },
+    {
+      "index": 10,
+      "fileName": "slus-01419.part010",
+      "sizeBytes": 13195650,
+      "sha256": "e3a1aacc17814087cd6e60862acbde3e8f65333456d0962da2f85d5fec22c76a"
+    }
+  ]
+}
